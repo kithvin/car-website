@@ -206,16 +206,15 @@ export default function Navbar() {
 
           {/* Desktop Button */}
           <div className="hidden lg:block">
-            <button className="rounded-full bg-[#F28C28] px-7 py-3 font-semibold text-white shadow-lg transition-all duration-300 hover:bg-[#d97706] hover:scale-105">
-              Book Now
-            </button>
+            <Link href="/contact">
+              <button className="rounded-full bg-[#F28C28] px-7 py-3 font-semibold text-white shadow-lg transition-all duration-300 hover:bg-[#d97706] hover:scale-105">
+                Book Now
+              </button>
+            </Link>
           </div>
 
           {/* Mobile Menu Button */}
-          <button
-            onClick={() => setIsOpen(!isOpen)}
-            className="lg:hidden"
-          >
+          <button onClick={() => setIsOpen(!isOpen)} className="lg:hidden">
             {isOpen ? (
               <X className="h-8 w-8 text-[#0F172A]" />
             ) : (
